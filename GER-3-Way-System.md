@@ -36,4 +36,4 @@ In Folgenden werden die Befehle (Ohne Argumente) den jeweiligen System grob zuge
 ||||||
 |/parcel||X|||
 |/parcel send||X|||
-|/parcel pack||X|X||
+|/parcel pack|||X||
