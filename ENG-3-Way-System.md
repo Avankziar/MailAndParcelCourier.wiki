@@ -35,4 +35,4 @@ In the following, the commands (without arguments) are roughly assigned to the r
 ||||||
 |/parcel||X|||
 |/parcel send||X|||
-|/parcel pack||X|X||
+|/parcel pack|||X||
