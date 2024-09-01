@@ -1,11 +1,14 @@
-Das Plugin ermöglich ein 3 Wege System. 
--  Elektronisch, im Sinne von "nur" Befehlen im Allgemeinen. Dabei nutzt man dann nur die E-Mails. Parcel werden auch nur mit dem Befehl */parcel send ...* verschickt.
-- Physikalisch, im Sinne, dass man zwar weiterhin auf Befehle angewiesen ist, jedoch werden einzelne Elemente Physikalisch abgearbeitet. Dadurch kommen die P-Mails hinein. Dort wird neben der Versendungsgebühr auch nun Papier als Item benötigt. Erhaltene P-Mails werden dann mit einem Rechtsklick in die Luft  geöffnet.
-- Physikalisch mit Mailboxen. Hier werden weitere Elemente physikalisiert. Bspw. wird dass Versenden von P-Mails und Parcel nun per Mailboxen durchgeführt. Man verpackt hier nun auch seine Parcel mit */parcel pack ...* und muss dann an eine Mailbox heran und mit leerer Hand plus Rechtsklick interagieren bevor man etwas wegschicken kann. Empfangene P-Mails und Parcel können nur durch eine eigene Mailbox erhalten werden, die man auf eine Kiste anlegen muss.
+Das Plugin ermöglicht ein 3-Wege-System:
 
-Natürlich kann man alles zusammen nutzen oder nur bestimmte bereiche für bestimmte Gruppen erlauben etc. da alles über Permission gesteuert sind, die sich in der commands.yml befinden.
+Elektronisch: Im Sinne von "nur" Befehlen im Allgemeinen. Dabei nutzt man dann ausschließlich E-Mails. Pakete werden auch nur mit dem Befehl /parcel send ... verschickt.
 
-In Folgenden werden die Befehle (Ohne Argumente) den jeweiligen System grob zugeordnet. (Befehle die nicht vorkommen, sind gobal gemeint)
+Physikalisch: Im Sinne dessen, dass man zwar weiterhin auf Befehle angewiesen ist, jedoch werden einzelne Elemente physisch abgearbeitet. Dadurch kommen die P-Mails ins Spiel. Neben der Versendungsgebühr wird hier auch Papier als Item benötigt. Erhaltene P-Mails werden dann mit einem Rechtsklick in die Luft geöffnet.
+
+Physikalisch mit Mailboxen: Hier werden weitere Elemente physisch umgesetzt. Beispielsweise wird das Versenden von P-Mails und Paketen nun über Mailboxen durchgeführt. Man verpackt seine Pakete mit /parcel pack ... und muss dann zu einer Mailbox gehen und mit leerer Hand per Rechtsklick interagieren, bevor man etwas verschicken kann. Empfangene P-Mails und Pakete können nur über eine eigene Mailbox empfangen werden, die man an eine Kiste anschließen muss.
+
+Natürlich kann man alles zusammen nutzen oder nur bestimmte Bereiche für bestimmte Gruppen erlauben, da alles über Berechtigungen gesteuert wird, die in der commands.yml konfiguriert sind.
+
+Im Folgenden werden die Befehle (ohne Argumente) den jeweiligen Systemen grob zugeordnet. (Befehle, die nicht vorkommen, sind global gemeint).
 
 |Befehle|Elektronisch|Physikalisch|Physikalisch+Mailboxen|Gedacht **nur** für Admins|
 |-----|-----|-----|-----|-----|
